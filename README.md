@@ -16,6 +16,7 @@ Each lesson is written so you can repeat it at home with your own kid.
 |---|------|--------|-----------------|
 | 1 | 2026-12-12 | [IP Addresses and a Secret Chat with Netcat](lessons/01-ip-addresses-and-netcat-chat.md) | What an IP address is, how to find yours, chatting between two computers with `nc` |
 | 2 | 2026-12-12 | [The Secret File Scavenger Hunt](lessons/02-secret-file-scavenger-hunt.md) | Making a file in `vim`, sharing files with `python3 -m http.server`, browsing another computer's files |
+| 3 | 2026-12-18 | [Secret Codes with tr and Locked Zip Files](lessons/03-secret-codes-with-tr-and-zip.md) | Swapping letters with `tr`, making and cracking a secret code, locking files with `zip -e` |
 
 ## A note on safety
 
